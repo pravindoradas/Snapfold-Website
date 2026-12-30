@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pravindoradas.github.io/Snapfold-Website/sitemap.xml
