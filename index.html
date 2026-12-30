@@ -3,31 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Snapfold — Smart Screenshot Organizer for Android</title>
-  <meta name="description" content="Snapfold lets you capture screenshots with a lightweight floating button and automatically organize them into smart local folders. Export to PDF or ZIP in one tap." />
-  <meta name="keywords" content="Snapfold, Android screenshot organizer, floating screenshot button, study screenshots, PDF export, ZIP export, folder screenshot app" />
+  <title>Snapfold - Screenshot Manager | Smart Folders for Android</title>
+  <meta name="description" content="Snapfold - Screenshot Manager lets you capture screenshots with a lightweight floating button and automatically organize them into smart local folders. Export to PDF or ZIP in one tap." />
+  <meta name="keywords" content="Snapfold, Snapfold - Screenshot Manager, Android screenshot organizer, floating screenshot button, study screenshots, PDF export, ZIP export" />
   <meta name="theme-color" content="#0D4732" />
-  <link rel="canonical" href="https://pravindoradas.github.io/Snapfold-Website/" />
+  <link rel="canonical" href="https://snapfold-app.github.io/" />
   <link rel="manifest" href="manifest.webmanifest" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://pravindoradas.github.io/Snapfold-Website/" />
-  <meta property="og:title" content="Snapfold — Smart Screenshot Organizer for Android" />
+  <meta property="og:url" content="https://snapfold-app.github.io/" />
+  <meta property="og:title" content="Snapfold - Screenshot Manager" />
   <meta property="og:description" content="One-tap floating capture, smart local folders, bookmarks, fast grid & zoom viewer, and PDF/ZIP export." />
-  <meta property="og:image" content="https://pravindoradas.github.io/Snapfold-Website/assets/logo.svg" />
+  <meta property="og:image" content="https://snapfold-app.github.io/assets/logo.svg" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Snapfold — Smart Screenshot Organizer" />
+  <meta name="twitter:title" content="Snapfold - Screenshot Manager" />
   <meta name="twitter:description" content="Capture screenshots straight into smart local folders and export PDF or ZIP in one tap." />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Snapfold",
+    "name": "Snapfold - Screenshot Manager",
     "operatingSystem": "Android 11+",
     "applicationCategory": "UtilitiesApplication",
     "softwareVersion": "1.0.10",
+    "url": "https://snapfold-app.github.io/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.pravinjjn.snapfold",
     "description": "Capture screenshots with a floating shutter and organize them straight into local folders with bookmarks and streaming PDF/ZIP export.",
     "offers": {
       "@type": "Offer",
@@ -54,6 +56,7 @@
 
       <nav class="nav-links" aria-label="Primary">
         <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#screenshots" data-i18n="nav_shots">Screenshots</a>
         <a href="#compare" data-i18n="nav_compare">Compare</a>
         <a href="#how-it-works" data-i18n="nav_how">How it works</a>
         <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
@@ -84,6 +87,7 @@
 
     <div id="mobileMenu" class="mobile-menu" hidden>
       <a href="#features" data-i18n="nav_features">Features</a>
+      <a href="#screenshots" data-i18n="nav_shots">Screenshots</a>
       <a href="#compare" data-i18n="nav_compare">Compare</a>
       <a href="#how-it-works" data-i18n="nav_how">How it works</a>
       <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
@@ -399,8 +403,36 @@
       </div>
     </section>
 
+    <!-- Real App Screenshots Gallery -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="tag_shots">SCREENSHOTS</span>
+          <h2 data-i18n="shots_title">See Snapfold in action</h2>
+          <p data-i18n="shots_sub">Tap any preview to view it full size.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="shot-card reveal" data-lightbox="assets/screenshot-floating.jpg" data-caption="Smart Floating Button — Capture, switch folders & create folders over any app.">
+            <img src="assets/screenshot-floating.jpg" alt="Snapfold smart floating capture button with quick folder picker" loading="lazy" />
+            <span class="shot-cap" data-i18n="shot_1">Smart Floating Button</span>
+          </button>
+
+          <button type="button" class="shot-card reveal" data-lightbox="assets/screenshot-folders.jpg" data-caption="Manage Folders Easily — Open, share PDF/ZIP, bookmark, resume, import, rename & delete.">
+            <img src="assets/screenshot-folders.jpg" alt="Snapfold folder management screen and quick action menu" loading="lazy" />
+            <span class="shot-cap" data-i18n="shot_2">Folder Management</span>
+          </button>
+
+          <button type="button" class="shot-card reveal" data-lightbox="assets/screenshot-settings.jpg" data-caption="Settings — Theme switcher, widget transparency, JPEG/PNG/WEBP & ZIP/PDF export.">
+            <img src="assets/screenshot-settings.jpg" alt="Snapfold settings showing theme, widget opacity, image and export formats" loading="lazy" />
+            <span class="shot-cap" data-i18n="shot_3">Settings &amp; Formats</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- Comparison Table -->
-    <section class="section section-alt" id="compare">
+    <section class="section" id="compare">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag" data-i18n="tag_compare">WHY SNAPFOLD</span>
@@ -650,6 +682,15 @@
   </footer>
 
   <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" hidden>&uarr;</button>
+
+  <!-- Lightbox Modal for Real Screenshots -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close preview">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
 
   <script src="script.js"></script>
 </body>
