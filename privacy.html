@@ -51,13 +51,22 @@
         <li><strong>Display over other apps (Overlay):</strong> Required to display the draggable floating shutter button and quick folder picker.</li>
         <li><strong>Screen capture (MediaProjection):</strong> Granted per capture session via Android&rsquo;s system dialog to capture still screenshots.</li>
         <li><strong>Notifications (Android 13+, optional):</strong> Shows an active status notification while the floating capture service is running.</li>
+        <li><strong>Internet &amp; Network Access:</strong> Used solely by third-party advertising services (Google AdMob) and consent management (Google User Messaging Platform) to load ads and manage privacy preferences.</li>
       </ul>
 
       <h2>3. Advertising &amp; Consent</h2>
-      <p>Snapfold uses Google AdMob to display banner ads and keep the app free. AdMob may collect device identifiers and usage data in accordance with Google&rsquo;s policies. Where required (such as EEA/UK), Snapfold presents consent controls via Google&rsquo;s User Messaging Platform (UMP) and exposes an <em>Ad Privacy Options</em> row inside Settings.</p>
+      <p>Snapfold uses <strong>Google AdMob</strong> to display banner ads and keep the app free. To serve ads, measure analytics and performance, and prevent fraud and security issues, AdMob may automatically collect and share the following data types (encrypted in transit via TLS) in accordance with Google&rsquo;s policies:</p>
+      <ul>
+        <li><strong>Location (Approximate location):</strong> Derived from your device&rsquo;s IP address.</li>
+        <li><strong>App activity (App interactions):</strong> App launches, taps, and ad interactions.</li>
+        <li><strong>App info and performance (Crash logs &amp; Diagnostics):</strong> Crash logs, launch time, hang rate, and energy usage.</li>
+        <li><strong>Device or other IDs:</strong> Android Advertising ID, App Set ID, and related identifiers.</li>
+      </ul>
+      <p>Where required (such as EEA/UK), Snapfold presents consent controls via Google&rsquo;s User Messaging Platform (UMP) and exposes an <em>Ad Privacy Options</em> row inside Settings.</p>
 
-      <h2>4. Backups &amp; Contact</h2>
-      <p>Cloud app backup is disabled (<code>allowBackup="false"</code>) for app preferences. If you have questions or requests regarding privacy, email <a href="mailto:jjnpravin@gmail.com" style="color: var(--primary); font-weight: 600;">jjnpravin@gmail.com</a>.</p>
+      <h2>4. Data Deletion, Backups &amp; Contact</h2>
+      <p>Because Snapfold requires no account and saves screenshots locally, deleting screenshots or folders inside the app removes them from your device. You can reset or delete your Android Advertising ID in device <strong>Settings &rarr; Privacy / Google &rarr; Ads</strong>, and review Google&rsquo;s policies at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600;">policies.google.com/privacy</a>.</p>
+      <p>Cloud app backup is disabled (<code>allowBackup="false"</code>) for app preferences. If you have privacy questions or data deletion requests, email <a href="mailto:jjnpravin@gmail.com" style="color: var(--primary); font-weight: 600;">jjnpravin@gmail.com</a>.</p>
     </article>
   </main>
 
